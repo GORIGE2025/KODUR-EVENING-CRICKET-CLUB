@@ -1,0 +1,54 @@
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800;900&family=JetBrains+Mono:wght@400;500;700&family=Space+Grotesk:wght@500;600;700&display=swap');
+@import "tailwindcss";
+
+@theme {
+  --font-sans: "Inter", ui-sans-serif, system-ui, sans-serif;
+  --font-mono: "JetBrains Mono", ui-monospace, SFMono-Regular, monospace;
+  --font-display: "Space Grotesk", sans-serif;
+  
+  --color-turf-dark: #f4f7f5;
+  --color-turf: #e2ebe5;
+  --color-turf-light: #d1e2d7;
+  --color-board: #1b4332;
+  --color-board-light: #ffffff;
+  --color-chalk: #111827;
+  --color-chalk-dim: #4b5563;
+  --color-tan: #1b4332;
+  --color-tan-dim: #047857;
+  --color-rope-red: #d90429;
+  --color-light-amber: #059669;
+}
+
+/* Custom Scrollbar */
+::-webkit-scrollbar {
+  width: 6px;
+  height: 6px;
+}
+::-webkit-scrollbar-track {
+  background: rgba(0, 0, 0, 0.2);
+}
+::-webkit-scrollbar-thumb {
+  background: var(--color-tan-dim);
+  border-radius: 4px;
+}
+::-webkit-scrollbar-thumb:hover {
+  background: var(--color-tan);
+}
+
+/* Base resets or utilities if needed */
+.score-led {
+  box-shadow: inset 0 0 12px rgba(124, 255, 178, 0.15);
+}
+
+@keyframes marquee {
+  0% {
+    transform: translateX(100%);
+  }
+  100% {
+    transform: translateX(-100%);
+  }
+}
+
+.animate-marquee {
+  animation: marquee 25s linear infinite;
+}

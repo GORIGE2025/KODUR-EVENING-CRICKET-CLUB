@@ -1,0 +1,6 @@
+{
+  "name": "Koduru Evening Cricket Club",
+  "description": "Schedule matches, track scores, and coordinate player availability for Koduru Evening Cricket Club (KECC).",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
